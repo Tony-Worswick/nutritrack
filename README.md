@@ -6,7 +6,7 @@ NutriTrack supports an existing weight-loss programme. **It never calculates or 
 
 ## Open / install
 
-**Live app: https://roy-cropper.github.io/nutritrack/**. Open it on your phone and tap **Install app** (or **Add to Home screen**). It then works offline.
+**Live app: https://tony-worswick.github.io/nutritrack/**. Open it on your phone and tap **Install app** (or **Add to Home screen**). It then works offline.
 
 Or scan with your phone's camera:
 
